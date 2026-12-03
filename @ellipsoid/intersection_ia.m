@@ -71,6 +71,9 @@ function E = intersection_ia(E1, X)
       dims2 = [dims2; dd];
     end
   elseif isa(X, 'Polyhedron')
+      if numel(X) > 1
+        error('INTERSECTION_IA: pass one Polyhedron at a time (arrays of Polyhedron are not supported).');
+      end
       dims2 = size(X.V,2);
   else
     dims2 = dimension(X);
