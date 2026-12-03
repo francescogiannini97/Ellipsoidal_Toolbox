@@ -27,7 +27,7 @@ function [d, status] = distance(E, X, flag)
 %                          ellipsoid or P - single polytope object, 
 %                          compute the distance from ellipsoids to polytopes pairwise.
 %                          P can also be an array of Polyhedron objects (MPT 3),
-%                          also unbounded and with equality constraints.
+%                          they must be bounded.
 %                          Requires Multi-Parametric Toolbox.
 %   D = DISTANCE(E, X, F)  Optional parameter F, if set to 1, indicates that
 %                          the distance should be computed in the metric
