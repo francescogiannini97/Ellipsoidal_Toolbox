@@ -53,6 +53,8 @@ function [X, FVAL] = ell_nlfnlc(objf, x0, nlcf, Options, varargin)
 %
 %    Alex Kurzhanskiy <akurzhan@eecs.berkeley.edu>
 %
+%   Updated by Francesco Giannini <francescogiannini97@libero.it>
+%
 
   ellOptions = ellOptions_fun();
 
