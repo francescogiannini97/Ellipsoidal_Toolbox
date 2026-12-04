@@ -1,8 +1,5 @@
 # Ellipsoidal Toolbox (ET) 3.0
 
-*Dedicated to the memory of Alexander Borisovich Kurzhanski (1939–2025),
-whose ellipsoidal calculus is the foundation of this toolbox.*
-
 Ellipsoidal Toolbox (ET) is a MATLAB toolbox for **ellipsoidal calculus** and
 **reachability analysis** of linear systems. It provides:
 
@@ -58,7 +55,7 @@ Demos: `ell_demo1` (ellipsoids), `ell_demo2` (plotting), `ell_demo3` (reachabili
 
 ## Documentation
 
-The manual is [`doc/ET_manual.pdf`](doc/ET_manual.pdf). It covers the theory
+The manual is [`ET_manual.pdf`](ET_manual.pdf). It covers the theory
 (ellipsoidal calculus, reachability), the installation and the function
 reference, with worked examples.
 
@@ -99,3 +96,7 @@ If you use ET in your work, please cite:
   year        = {2006}
 }
 ```
+
+
+*Dedicated to the memory of Alexander Borisovich Kurzhanski (1939–2025),
+whose ellipsoidal calculus is the foundation of this toolbox.*
