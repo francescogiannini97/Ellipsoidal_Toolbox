@@ -23,8 +23,7 @@ function display(E)
 %
 %    Alex Kurzhanskiy <akurzhan@eecs.berkeley.edu>
 %
-%   Restored in version 3.0 (the file was missing although it is listed
-%   in ELLIPSOID/CONTENTS and in the manual).
+%   Updated by Francesco Giannini <francescogiannini97@libero.it>
 %
 
   fprintf('\n');
