@@ -29,7 +29,8 @@ function res = isparallel(H1, H2)
 %
 %    Alex Kurzhanskiy <akurzhan@eecs.berkeley.edu>
 %
-
+%   Updated by Francesco Giannini <francescogiannini97@libero.it>
+%
 
   if ~(isa(H1, 'hyperplane')) | ~(isa(H2, 'hyperplane'))
     error('ISPARALLEL: input arguments must be hyperplanes.');
