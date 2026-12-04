@@ -35,6 +35,8 @@ function HA = hyperplane(v, c)
 %
 %    Alex Kurzhanskiy <akurzhan@eecs.berkeley.edu>
 %
+%   Updated by Francesco Giannini <francescogiannini97@libero.it>
+%
 
   ellOptions = ellOptions_fun();
 
