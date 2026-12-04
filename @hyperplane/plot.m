@@ -40,6 +40,8 @@ function plot(varargin)
 %
 %    Alex Kurzhanskiy <akurzhan@eecs.berkeley.edu>
 %
+%   Updated by Francesco Giannini <francescogiannini97@libero.it>
+%
 
   ellOptions = ellOptions_fun();
 
