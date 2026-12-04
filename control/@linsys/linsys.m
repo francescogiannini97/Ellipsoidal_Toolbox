@@ -107,6 +107,8 @@ function ls = linsys(A, B, U, G, V, C, W, D)
 %
 %    Alex Kurzhanskiy <akurzhan@eecs.berkeley.edu>
 %
+%   Updated by Francesco Giannini <francescogiannini97@libero.it>
+%
 
   ellOptions = ellOptions_fun();
 
