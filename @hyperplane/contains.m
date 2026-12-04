@@ -28,7 +28,8 @@ function res = contains(H, X)
 %
 %    Alex Kurzhanskiy <akurzhan@eecs.berkeley.edu>
 %
-
+%   Updated by Francesco Giannini <francescogiannini97@libero.it>
+%
   ellOptions = ellOptions_fun();
 
   if ~(isa(H, 'hyperplane'))
