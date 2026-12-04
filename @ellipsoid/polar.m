@@ -39,6 +39,8 @@ function P = polar(E)
 %
 %    Alex Kurzhanskiy <akurzhan@eecs.berkeley.edu>
 %
+%   Updated by Francesco Giannini <francescogiannini97@libero.it>
+%
 
   if ~(isa(E, 'ellipsoid'))
     error('POLAR: input argument must be array of ellipsoids.');
